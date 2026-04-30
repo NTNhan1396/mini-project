@@ -8,13 +8,20 @@
   </head>
   <body>
     <div class="container">
+      <!-- <button class="dark-mode">Dark mode</button> -->
       <div class="todo-app">
-        <h2>To-Do List</h2>
+        <div class="filter">
+          <button onclick="filter('all')">All</button>
+          <button onclick="filter('active')">Active</button>
+          <button onclick="filter('completed')">Completed</button>
+        </div>
 
+        <h2>To-Do List</h2>
         <!-- Input -->
         <div class="row">
           <input type="text" id="input-box" placeholder="Add your task..." />
           <button id="add-btn">Add</button>
+          <button id="clear-btn">Clear</button>
         </div>
 
         <!-- List -->

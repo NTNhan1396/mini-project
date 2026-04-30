@@ -51,7 +51,8 @@ body {
 }
 
 /* Button */
-#add-btn {
+#add-btn,
+#clear-btn {
   padding: 10px 15px;
   border: none;
   background: #667eea;
@@ -59,9 +60,11 @@ body {
   border-radius: 8px;
   cursor: pointer;
   transition: 0.2s;
+  flex: 1;
 }
 
-#add-btn:hover {
+#add-btn:hover,
+#clear-btn:hover {
   background: #5a67d8;
 }
 
@@ -105,4 +108,22 @@ body {
   background: transparent;
   cursor: pointer;
   font-size: 16px;
+}
+
+.filter {
+  margin-bottom: 10px;
+}
+
+.filter button {
+  font-size: 15px;
+  border-radius: 5px;
+  border: 1px solid black;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 5px;
+  transition: transform 0.4s ease;
+}
+
+.filter button:hover {
+  transform: scale(1.1);
 }
